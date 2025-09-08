@@ -1,0 +1,6 @@
+**
+BUGS FOR THIS PROJECT
+**
+
+1. the indexing of book ID is not matching with other IDs like authorID and categoryID when adding or editing the book or author or category.
+2. the editing of book sometimes doesnt contain the description at all.

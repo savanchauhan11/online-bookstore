@@ -1,0 +1,31 @@
+
+        .card {
+            background-color: #1e1e1e;
+            color: #f1f1f1;
+            border: 1px solid #2c2c2c;
+            transition: transform 0.25s ease, box-shadow 0.25s ease;
+            z-index: 2;
+        }
+
+        .card:hover {
+            transform: scale(1.03);
+            box-shadow: 0 8px 20px rgba(0, 0, 0, 0.6);
+            z-index: 5;
+        }
+
+        .card img {
+            max-height: 450px;
+            width: 100%;
+            object-fit: contain;
+        }
+
+        .btn-custom {
+            border-radius: 5px;
+            font-size: 1.1rem;
+            padding: 0.6rem 1.2rem;
+        }
+
+        .card-container {
+            max-width: 850px;
+            margin: auto;
+        }
